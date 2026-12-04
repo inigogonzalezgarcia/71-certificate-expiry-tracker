@@ -1,0 +1,23 @@
+{
+  "organisation": "Northwind Traders",
+  "review": "2026-12-04 09:00:00",
+  "red_days": 14,
+  "amber_days": 45,
+  "auto_red_days": 7,
+  "ca_red_days": 180,
+  "ca_amber_days": 365,
+  "secret_max_days": 730,
+  "min_rsa_bits": 2048,
+  "min_ec_bits": 256,
+  "wildcard_hosts": 5,
+  "stampede": 5,
+  "horizon_days": 90,
+  "score_amber": 90,
+  "score_red": 75,
+  "previous_score": 61.2,
+  "owners": {
+    "pki": "Iker Etxeberria (PKI)",
+    "identity": "Marta Gil (Identity)",
+    "services": "Service owners"
+  }
+}

@@ -1,0 +1,16 @@
+App,AppId,Kind,Name,Start,End,Owners
+Payroll connector,0000562f-demo,Password,prod,2025-12-10 10:00:00,2026-12-10 10:00:00,Marta Gil
+Power BI dataset refresh,000068df-demo,Password,refresh,2025-12-02 10:00:00,2026-12-02 10:00:00,
+Salesforce,00004a6d-demo,SAML signing,,2023-12-16 10:00:00,2026-12-15 10:00:00,Sales systems
+Expense management,00001635-demo,SAML signing,,2023-12-25 10:00:00,2026-12-24 10:00:00,Finance systems
+Concur travel,0000e211-demo,SAML signing,,2025-01-08 10:00:00,2028-01-08 10:00:00,Finance systems
+HR portal,00001dbc-demo,Password,2025,2025-12-09 10:00:00,2026-12-09 10:00:00,HR systems
+HR portal,00001dbc-demo,Password,2026,2026-11-19 10:00:00,2027-11-19 10:00:00,HR systems
+Backup reporting,00008851-demo,Password,never-expires,2024-11-14 10:00:00,2034-11-12 10:00:00,
+Warehouse robots API,00005352-demo,Password,vendor,2021-01-14 10:00:00,2031-01-12 10:00:00,Logistics systems
+EDI mapping service,00007e4c-demo,Certificate,AS2 client,2025-01-11 10:00:00,2027-01-11 10:00:00,Integration team
+Intune NDES connector,0000cecb-demo,Certificate,,2025-08-01 10:00:00,2027-08-01 10:00:00,Iker Etxeberria (PKI)
+Graph inventory script,00007852-demo,Certificate,,2026-04-03 10:00:00,2027-04-03 10:00:00,
+ServiceDesk mail ingest,0000e8e4-demo,Password,,2025-02-12 10:00:00,2027-02-12 10:00:00,IT operations
+Jira SSO,0000e1ce-demo,SAML signing,,2025-07-27 10:00:00,2028-07-26 10:00:00,IT operations
+Logistics BI,00003f02-demo,Password,,2025-01-02 10:00:00,2027-01-02 10:00:00,BI team
